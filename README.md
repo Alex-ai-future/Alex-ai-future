@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+👋 BUAA CS graduate
+
+Formerly @Douyin Ecom | @Microsoft Kubernetes | @Daocloud AI Infra
+
+A fresh enthusiast in open source, focusing on distributed system, cloud native and AI infrastructure.
+
+Love learning, sharing and exploring open source.
