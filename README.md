@@ -17,7 +17,9 @@ Here are some ideas to get you started:
 
 👋 BUAA CS graduate
 
-Formerly @Douyin Ecom | @Microsoft Kubernetes | @Daocloud AI Infra
+Formerly @Douyin Ecom | @Microsoft Kubernetes 
+
+Now @Daocloud AI Infra
 
 A fresh enthusiast in open source, focusing on distributed system, cloud native and AI infrastructure.
 
